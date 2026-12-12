@@ -39,14 +39,6 @@ Computer Science student at **Ramdeobaba University**, focused on cloud infrastr
 
 ## GitHub Activity
 
-<div align="center">
-  <img width="100%" src="./profile-stats.svg" alt="Live all-time GitHub commit contribution count" />
-</div>
-
-<div align="center">
+<picture>
   <img width="100%" src="./profile-3d-contrib/profile-green.svg" alt="Live GitHub contribution activity graph" />
-</div>
-
-<div align="center">
-  <sub>Open to learning, collaboration, and building reliable systems.</sub>
-</div>
+</picture>
