@@ -40,12 +40,11 @@ Computer Science student at **Ramdeobaba University**, focused on cloud infrastr
 ## GitHub Activity
 
 <div align="center">
-  <img width="49%" height="180" src="https://github-readme-stats.vercel.app/api?username=unknownmember4u&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github&include_all_commits=true&cache_seconds=1800" alt="Prakash's all-time GitHub stats, including total commits" />
-  <img width="49%" height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=unknownmember4u&layout=compact&theme=github_dark&hide_border=true&langs_count=8&cache_seconds=1800" alt="Top languages" />
+  <img width="100%" src="./profile-stats.svg" alt="Live all-time GitHub commit contribution count" />
 </div>
 
 <div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=unknownmember4u&theme=github-compact&hide_border=true&area=true" alt="Live GitHub contribution activity graph" />
+  <img width="100%" src="./profile-3d-contrib/profile-green.svg" alt="Live GitHub contribution activity graph" />
 </div>
 
 <div align="center">

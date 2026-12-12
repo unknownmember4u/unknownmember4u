@@ -1,0 +1,96 @@
+name: Update live profile stats
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Generate all-time commit stats
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PROFILE_USERNAME: ${{ github.repository_owner }}
+        run: |
+          python - <<'PY'
+          import datetime
+          import json
+          import os
+          import urllib.request
+          import xml.sax.saxutils
+
+          now = datetime.datetime.now(datetime.timezone.utc)
+          username = os.environ["PROFILE_USERNAME"]
+          token = os.environ["GH_TOKEN"]
+          query = """query($login: String!, $from: DateTime!, $to: DateTime!) {
+            user(login: $login) {
+              contributionsCollection(from: $from, to: $to) {
+                totalCommitContributions
+              }
+            }
+          }"""
+          total_commits = 0
+
+          for year in range(2008, now.year + 1):
+              start = datetime.datetime(year, 1, 1, tzinfo=datetime.timezone.utc)
+              end = min(
+                  datetime.datetime(year + 1, 1, 1, tzinfo=datetime.timezone.utc),
+                  now,
+              )
+              if start >= end:
+                  continue
+
+              payload = json.dumps({
+                  "query": query,
+                  "variables": {
+                      "login": username,
+                      "from": start.isoformat().replace("+00:00", "Z"),
+                      "to": end.isoformat().replace("+00:00", "Z"),
+                  },
+              }).encode()
+              request = urllib.request.Request(
+                  "https://api.github.com/graphql",
+                  data=payload,
+                  headers={
+                      "Authorization": f"Bearer {token}",
+                      "Content-Type": "application/json",
+                  },
+              )
+              with urllib.request.urlopen(request) as response:
+                  result = json.load(response)
+              if result.get("errors"):
+                  raise RuntimeError(result["errors"])
+              user = result.get("data", {}).get("user")
+              if user is None:
+                  raise RuntimeError(f"GitHub user not found: {username}")
+              total_commits += user["contributionsCollection"]["totalCommitContributions"]
+
+          updated = now.strftime("%Y-%m-%d %H:%M UTC")
+          safe_updated = xml.sax.saxutils.escape(updated)
+          svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="760" height="170" viewBox="0 0 760 170" role="img" aria-labelledby="title description">
+            <title id="title">All-time GitHub commit contributions</title>
+            <desc id="description">{total_commits:,} commit contributions since 2008. Updated {safe_updated}.</desc>
+            <rect width="760" height="170" rx="12" fill="#0d1117" stroke="#30363d" />
+            <text x="32" y="42" fill="#8b949e" font-family="Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="1">ALL-TIME COMMIT CONTRIBUTIONS</text>
+            <text x="32" y="112" fill="#58a6ff" font-family="Arial, sans-serif" font-size="54" font-weight="700">{total_commits:,}</text>
+            <text x="32" y="145" fill="#8b949e" font-family="Arial, sans-serif" font-size="12">Updated {safe_updated}</text>
+          </svg>
+          '''
+          with open("profile-stats.svg", "w", encoding="utf-8") as output:
+              output.write(svg)
+          PY
+      - name: Commit updated stats
+        run: |
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add profile-stats.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "Update live profile commit stats"
+            git push
+          fi
