@@ -22,9 +22,7 @@ Computer Science student at **Ramdeobaba University**, focused on cloud infrastr
 ## Tech Stack
 
 <div align="center">
-  <p>
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/rust/rust-original.svg" width="48" height="48" alt="Rust" title="Rust" />
-  </p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/rust/rust-original.svg" width="48" height="48" alt="Rust" title="Rust" /><br />
   <img src="https://skillicons.dev/icons?i=linux,arch,bash,aws,docker,kubernetes,terraform,ansible,python,go,java,js,ts,react,postgres,mysql,mongodb,git,github,nginx&perline=10&padding=10" alt="Technology skills, including Rust" />
 </div>
 
