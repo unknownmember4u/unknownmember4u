@@ -22,7 +22,10 @@ Computer Science student at **Ramdeobaba University**, focused on cloud infrastr
 ## Tech Stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=linux,arch,bash,aws,docker,kubernetes,terraform,ansible,python,go,rust,java,js,ts,react,postgres,mysql,mongodb,git,github,nginx&perline=10" alt="Technology skills" />
+  <p>
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/rust/rust-original.svg" width="48" height="48" alt="Rust" title="Rust" />
+  </p>
+  <img src="https://skillicons.dev/icons?i=linux,arch,bash,aws,docker,kubernetes,terraform,ansible,python,go,java,js,ts,react,postgres,mysql,mongodb,git,github,nginx&perline=10&padding=10" alt="Technology skills, including Rust" />
 </div>
 
 ## Featured Projects
@@ -39,12 +42,12 @@ Computer Science student at **Ramdeobaba University**, focused on cloud infrastr
 ## GitHub Activity
 
 <div align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=unknownmember4u&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="Prakash's GitHub stats" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=unknownmember4u&layout=compact&theme=github_dark&hide_border=true&langs_count=8" alt="Top languages" />
+  <img width="49%" height="180" src="https://github-readme-stats.vercel.app/api?username=unknownmember4u&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github&include_all_commits=true&cache_seconds=1800" alt="Prakash's all-time GitHub stats, including total commits" />
+  <img width="49%" height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=unknownmember4u&layout=compact&theme=github_dark&hide_border=true&langs_count=8&cache_seconds=1800" alt="Top languages" />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=unknownmember4u&theme=github-compact&hide_border=true&area=true" alt="Contribution activity graph" />
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=unknownmember4u&theme=github-compact&hide_border=true&area=true" alt="Live GitHub contribution activity graph" />
 </div>
 
 <div align="center">
