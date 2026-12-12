@@ -1,76 +1,52 @@
-<!-- Animated SVG banner or shape divider works here (see NOTES for links to generators) -->
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?lines=Hey+there!+I'm+Prakash+Gond;DevOps+Explorer;Open+Source+Contributor&center=true&width=650&height=45" alt="Typing SVG">
-</p>
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=wave&color=auto&height=110&section=header&fontSize=32" alt="Header" /></p>
-
-<!-- Quick Info Cards -->
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,python,aws,docker,linux,git" alt="Skills" />
-</p>
-<p align="center">
-  <b>BTech CS'25 | ML ☁️ DevOps | Nagpur, India</b><br>
-  <img src="https://readme-activity-graph.vercel.app/graph?username=unknownmember4u&bg_color=151515&color=90f1ef&line=00bfae&point=fff200&area=true&hide_border=true" alt="Activity Graph"/>
-</p>
-
----
-
-## 🎓 About Me
 <div align="center">
-
-<!-- mini icons row -->
-<a href="#"><img src="https://img.shields.io/badge/CS%20@%20RBU-purple?style=flat-square&logo=graduationcap&logoColor=white" /></a>
-<a href="#"><img src="https://img.shields.io/badge/Location-Nagpur-orange?style=flat-square&logo=googlemaps&logoColor=white" /></a>
-<a href="#"><img src="https://img.shields.io/badge/Cloud-AWS-blue?style=flat-square&logo=amazonaws&logoColor=white" /></a>
-<a href="#"><img src="https://img.shields.io/badge/Linux-Arch-green?style=flat-square&logo=linux&logoColor=white" /></a>
-<a href="#"><img src="https://img.shields.io/badge/DevOps-Automation-teal?style=flat-square&logo=docker&logoColor=white" /></a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Prakash+Gond;Cloud+%7C+DevOps+%7C+SRE;Infrastructure+%26+Security+Builder" alt="Typing introduction" />
 </div>
 
-- 🌱 Cloud → DevOps automation
-- 💡 Open-source & community enthusiast
-- 💻 Problem-solving | Tech exploration
-
----
-
-## 📊 3D Contribution Skyline
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/unknownmember4u/unknownmember4u/main/profile-3d-contrib/profile-night-view.svg" alt="3D skyline-style GitHub contribution graph in a night cityscape theme" />
-</p>
-
----
-
-## 🚀 Featured Projects
 <div align="center">
-  
-[![NyayMitra](https://img.shields.io/badge/NyayMitra-Legal_Aid-blue?logo=github)](https://github.com/unknownmember4u/NyayMitra.git)
-[![AI-Veritas](https://img.shields.io/badge/AI--Veritas-AI_Verify-brightgreen?logo=github)](https://github.com/unknownmember4u/Ai-Veritas.git)
-[![PentestIQ](https://img.shields.io/badge/PentestIQ-Pentest-orange?logo=github)](https://github.com/unknownmember4u/PentestIQ.git)
-[![Backup/Restore](https://img.shields.io/badge/Backup_Restore-DevOps_Utility-yellow?logo=github)](https://github.com/unknownmember4u/Automated-Backup-Restore-System.git)
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Website-0A66C2?style=for-the-badge&logo=google-chrome&logoColor=white)](https://portfolio-prakashgond.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Prakash_Gond-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prakash-gond)
+[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:unknownmember4u@gmail.com)
+
 </div>
 
----
+## About
 
+Computer Science student at **Ramdeobaba University**, focused on cloud infrastructure, DevOps, Linux, site reliability, and applied security.
 
-## 🤝 Let’s Connect!
+- Building infrastructure, automation, and self-hosted tools
+- Working across cloud platforms, containers, and Linux systems
+- Interested in open source, SRE practices, and security engineering
+- Based in India
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/prakash-gond">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="mailto:unknownmember4u@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="tel:+919022514183">
-    <img src="https://img.shields.io/badge/Phone-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
-  </a>
-</p>
-
----
-
+## Tech Stack
 
 <div align="center">
-  <sub>Last updated: March 2026 • Star ⭐️ if you liked my work!</sub>
+  <img src="https://skillicons.dev/icons?i=linux,arch,bash,aws,docker,kubernetes,terraform,ansible,python,go,rust,java,js,ts,react,postgres,mysql,mongodb,git,github,nginx&perline=10" alt="Technology skills" />
 </div>
 
----
+## Featured Projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| [**Aegis**](https://github.com/unknownmember4u/aegis) | Local-first infrastructure intelligence for discovery, incident explanation, change-impact simulation, and governed recovery. | Go, PostgreSQL, Make |
+| [**Wi-Fi NetMapper**](https://github.com/unknownmember4u/Wifi-NetMapper) | Discovers authorized network devices, correlates topology data, and provides monitoring, history, and visualization. | Rust, SQLite, TypeScript, React |
+| [**NyayMitra**](https://github.com/unknownmember4u/NyayMitra) | Legal aid and justice-focused web application for connecting users with practical support. | JavaScript, HTML, CSS, PowerShell |
+| [**NaugeSecurity**](https://github.com/unknownmember4u/NaugeSecurity) | AI-assisted web security platform for ownership verification, attack-surface discovery, vulnerability analysis, and remediation guidance. | TypeScript, JavaScript |
+| [**PentestIQ**](https://github.com/unknownmember4u/PentestIQ) | Web security and penetration-testing toolkit for assessment workflows and reporting. | Python, JavaScript, Shell |
+| [**Daemon OS**](https://github.com/unknownmember4u/DaemonOS) | Rust and shell based project exploring operating-system tools and Linux-oriented system utilities. | Rust, Shell |
+
+## GitHub Activity
+
+<div align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=unknownmember4u&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="Prakash's GitHub stats" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=unknownmember4u&layout=compact&theme=github_dark&hide_border=true&langs_count=8" alt="Top languages" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=unknownmember4u&theme=github-compact&hide_border=true&area=true" alt="Contribution activity graph" />
+</div>
+
+<div align="center">
+  <sub>Open to learning, collaboration, and building reliable systems.</sub>
+</div>
