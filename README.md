@@ -21,7 +21,7 @@ I'm a Computer Science student at **Ramdeobaba University** in India, interested
 ## What I Work With
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=rust,linux,arch,bash,aws,docker,kubernetes,terraform,ansible,python,go,java,js,ts,react,postgres,mysql,mongodb,git,github,nginx&perline=10&padding=10" alt="Technology stack: Rust, Linux, AWS, Docker, Kubernetes, Terraform, Ansible, Python, Go, JavaScript, TypeScript, React, databases, Git, and Nginx" />
+  <img src="https://skillicons.dev/icons?i=rust,linux,arch,bash,aws,docker,kubernetes,terraform,ansible,python,go,java,js,ts,react,postgres,mysql,mongodb,git,github&perline=10&padding=10" alt="Technology stack: Rust, Linux, AWS, Docker, Kubernetes, Terraform, Ansible, Python, Go, JavaScript, TypeScript, React, databases, Git" />
 </div>
 
 ## Featured Projects
